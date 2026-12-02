@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "invitacion-boda",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+
+  // Base de datos D1 (crear con: wrangler d1 create boda)
+  // Pega aquí el database_id que devuelva el comando.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "boda",
+      "database_id": "af20a9cc-77ea-4df8-8ec9-57f9f1e79d48"
+    }
+  ],
+
+  // Dominio propio: requiere que el hostname esté en una zona de tu cuenta.
+  // "routes": [{ "pattern": "boda.clproyect.com", "custom_domain": true }],
+
+  // Imágenes propias del diseño (fondo, sobre, forro, tarjeta): carpeta public/img.
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+
+  "observability": { "enabled": true }
+}

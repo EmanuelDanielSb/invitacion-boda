@@ -1,0 +1,18 @@
+# Lista de invitados — Ema & Estefy (03.04.2027)
+
+Rellena una línea por invitado o familia y pásame el archivo (o pega la lista en el chat).
+Yo genero el SQL con los enlaces únicos listos para enviar.
+
+Formato: `nombre_o_familia | saludo_personalizado | plazas | contacto`
+
+```
+Familia Pérez | Ana y Luis | 2 |
+María Gómez | María | 1 | maria@example.com
+Familia Rodríguez | Carmen y José | 4 | 600000000
+```
+
+Notas:
+- **plazas** = cuántas personas puede confirmar ese enlace (1 a 20).
+- **saludo** es lo que verá en grande en su invitación; si lo dejas vacío se usa el nombre.
+- **contacto** es solo para tu control interno, nunca se muestra en el sitio.
+- Total estimado: ~60 personas → unas 25-35 invitaciones (una por familia/grupo).
